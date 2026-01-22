@@ -1,0 +1,64 @@
+@import 'tailwindcss';
+@import './css/_vars.css';
+@import './css/_utilities.css';
+@plugin "@tailwindcss/forms";
+
+@theme inline {
+  --font-sans: var(--font-poppins), 'Helvetica Neue', 'Arial Nova', sans-serif;
+}
+
+@theme {
+  /* (mirror in _vars.css if edited) */
+  --breakpoint-*: initial;
+  --breakpoint-sm: 37.5rem; /* 600px */
+  --breakpoint-md: 48rem; /* 768px */
+  --breakpoint-lg: 64rem; /* 1024px */
+  --breakpoint-xl: 80rem; /* 1280px */
+  --breakpoint-2xl: 90rem; /* 1440px */
+  --breakpoint-3xl: 105rem; /* 1680px */
+
+  --leading-*: initial;
+  --tracking-*: initial;
+
+  --spacing: 0.0625rem;
+  --spacing-em: 1em;
+  --spacing-gut: var(--gut);
+  --spacing-gut-150: calc(var(--gut) * 1.5);
+  --spacing-gut-200: calc(var(--gut) * 2);
+  --spacing-gut-300: calc(var(--gut) * 3);
+  --spacing-gut-half: calc(var(--gut) / 2);
+  --spacing-outdent: -0.065em;
+
+  --font-weight-default: 300;
+  --font-weight-bold: 600;
+}
+
+button {
+  @apply cursor-pointer;
+}
+
+/* Type Styles */
+
+.ts-p-md {
+  @apply leading-140 text-15 md:text-16 xl:text-18;
+}
+
+.ts-p-sm {
+  @apply leading-140 text-13 font-medium;
+}
+
+.ts-h1 {
+  @apply uppercase text-14 md:text-18 font-bold tracking-10 leading-120;
+}
+
+.ts-h2 {
+  @apply uppercase leading-120 text-13;
+}
+
+.ts-h3 {
+  @apply uppercase leading-120 text-9 font-medium;
+}
+
+.inline-link {
+  @apply nice-underline transition-opacity hover:opacity-50;
+}
